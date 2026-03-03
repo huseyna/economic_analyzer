@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+ENV/
+*.swp
+.coverage
+htmlcov/
+
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+.pip-cache/
